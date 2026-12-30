@@ -7,6 +7,27 @@
 [![Unity 6 URP 2D](https://img.shields.io/badge/Unity-6%20URP%202D-blue.svg)](#unity-6-urp-2d-integration)
 [![Agent Skill Ready](https://img.shields.io/badge/Agent%20Skill-SKILL.md-orange.svg)](SKILL.md)
 
+<p align="center">
+  <img src="assets/hero_static_vs_unity6_live.jpg" alt="Static 2:1 Pixel Art to Live Unity 6 URP 2D RPG Scene" width="100%" />
+</p>
+
+> **Left**: Static 2:1 true-pixel base art (`PPU = 32`, `FilterMode.Point`).  
+> **Right**: Live **Unity 6 URP 2D** scene powered by this pipeline — `7 FPS` stepped pixel water, real-time 2D lantern lighting, `16-bit` per-pixel 2.5D occlusion (solid parapets + `2×2` Bayer X-Ray canopies), and continuous 2:1 diagonal wall sliding.
+
+---
+
+## Visual Breakdown / 核心效果一览
+
+### 1. The 4-Layer Pure-2D Data Contract (`base_clean` + `water` + `walk` + `depth16`)
+<p align="center">
+  <img src="assets/four_layer_breakdown.jpg" alt="4-Layer Pure-2D Data Contract Breakdown" width="100%" />
+</p>
+
+### 2. Automated 100+ Map X-Ray QA & One-Command Auto-Healer (Synthetic Demo)
+<p align="center">
+  <img src="assets/xray_before_after.jpg" alt="Automated X-Ray QA and One-Command Auto-Healer Before and After" width="100%" />
+</p>
+
 ---
 
 ## Why I Built & Open-Sourced This / 为什么要开源这套技能？
